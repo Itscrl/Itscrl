@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="263" viewBox="0 0 864 263" role="img" aria-labelledby="title description">
+  <title id="title">Itscrl profile banner</title>
+  <desc id="description">Four pixel-art stops for reading and films, data engineering, volunteering and community service, and outdoor activities. Two hands holding a heart mark the volunteering stop.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#294237" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="862" height="261" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path fill="#14231d" d="M0 0h864v263H0z"/>
+    <path fill="url(#grid)" d="M0 47h864v142H0z"/>
+    <path fill="#1a2d24" d="M0 188h864v75H0z"/>
+    <path stroke="#3a5949" d="M0 47.5h864M0 188.5h864"/>
+  </g>
+  <rect x="1" y="1" width="862" height="261" rx="12" fill="none" stroke="#496557" stroke-width="2"/>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-weight="700">
+    <path fill="#b9f681" d="M25 19h10v10H25z"/>
+    <path fill="#dfffc2" d="M25 19h5v5h-5z"/>
+    <text x="47" y="31" fill="#f5f1dd" font-size="22" letter-spacing="2">@ITSCRL</text>
+    <text x="836" y="30" text-anchor="end" fill="#abc6b5" font-size="20" letter-spacing="1">BICOL, PHILIPPINES</text>
+  </g>
+
+  <!-- The trail connects the four platforms. -->
+  <path d="M29 152h61l47 18h75l69-23h59l44 23h79l50-23h53l53 23h74l51-18h79" fill="none" stroke="#2d503c" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M29 152h61l47 18h75l69-23h59l44 23h79l50-23h53l53 23h74l51-18h79" fill="none" stroke="#9cda77" stroke-width="3" stroke-linejoin="round" stroke-dasharray="5 7"/>
+  <g fill="#b9f681">
+    <path d="M24 147h10v10H24zM816 145l10 7-10 7z"/>
+    <path d="M208 166h8v8h-8zM419 166h8v8h-8zM652 166h8v8h-8z"/>
+  </g>
+  <path d="M44 92h14v14H44zM204 96h12v12h-12zM417 83h12v12h-12zM627 102h14v14h-14zM803 105h14v14h-14z" fill="none" stroke="#456451" stroke-width="2"/>
+  <path d="M68 81h6v6h-6zM236 119h6v6h-6zM391 119h6v6h-6zM660 83h6v6h-6zM786 76h6v6h-6z" fill="#6a8f72"/>
+
+  <!-- Open book -->
+  <g transform="translate(83 67)">
+    <path fill="#0d1612" d="M-23 76h106l16 11-16 12H-23L-39 87z"/>
+    <path fill="#476a50" d="M-23 73h106l16 11-16 9H-23l-16-9z"/>
+    <path fill="#72976a" d="M-23 73h106l11 8H-34z"/>
+    <path fill="#ab7346" d="M-17 27l33-6 14 9 14-9 33 6v47l-33-3-14 7-14-7-33 3z"/>
+    <path fill="#d39b58" d="M-13 23l29-7 14 9 14-9 29 7v45l-29-3-14 8-14-8-29 3z"/>
+    <path fill="#fff2c5" d="M-10 18l26-7 14 9v47l-14-7-26 4z"/>
+    <path fill="#f4d391" d="M30 20l14-9 26 7v46l-26-4-14 7z"/>
+    <path fill="#bd874d" d="M-4 28l19-4v3l-19 4zm0 10 19-4v3l-19 4zm0 10 19-4v3l-19 4zM45 24l19 4v3l-19-4zm0 10 19 4v3l-19-4zm0 10 19 4v3l-19-4z"/>
+    <path fill="#ae7950" d="M51 13l7 2v18l-3-4-4 2z"/>
+  </g>
+
+  <!-- Computer -->
+  <g transform="translate(280 64)">
+    <path fill="#0d1612" d="M-10 79h110l16 11-16 12H-10l-16-12z"/>
+    <path fill="#476a50" d="M-10 76h110l16 11-16 9H-10l-16-9z"/>
+    <path fill="#72976a" d="M-10 76h110l11 8H-21z"/>
+    <path fill="#344d3e" d="M9 17h75v48H9zM39 60h12v11H39zM28 71h34v8H28z"/>
+    <path fill="#77a875" d="M12 13h66v49H12zM34 70h22v6H34z"/>
+    <path fill="#b9f681" d="M12 13h66v4H12zM12 17h4v41h-4z"/>
+    <path fill="#223c30" d="M19 21h52v31H19z"/>
+    <path fill="none" stroke="#b9f681" stroke-width="3" d="m29 30 7 6-7 6m14 0h14"/>
+    <path fill="#e6ffe0" d="M65 55h4v3h-4z"/>
+  </g>
+
+  <!-- Helping hands and heart -->
+  <g transform="translate(492 64)">
+    <path fill="#0d1612" d="M-9 79h112l16 11-16 12H-9l-16-12z"/>
+    <path fill="#476a50" d="M-9 76h112l16 11-16 9H-9l-16-9z"/>
+    <path fill="#72976a" d="M-9 76h112l11 8H-20z"/>
+    <path fill="#e79273" d="M23 21h6v-7h14v7h7v-7h14v7h6v14h-6v7h-7v7h-7v7h-7v-7h-7v-7h-7v-7h-6z"/>
+    <path fill="#ffbe9d" d="M29 14h14v5H33v9h-5v-7h1zM50 14h14v5H50z"/>
+    <path fill="#bb674f" d="M64 28h6v7h-6v7h-7v7h-7v7h-7v-7h7v-7h7v-7h7z"/>
+    <path fill="#8fbf92" d="M10 40h9v13h8v7h7l12 12v6H29v-5h-8L10 62zM84 40h-9v13h-8v7h-7L48 72v6h17v-5h8l11-11z"/>
+    <path fill="#bbdfad" d="M10 40h5v22l9 9h-3L10 62zM84 40h-5v22l-9 9h3l11-9z"/>
+  </g>
+
+  <!-- Mountain trail -->
+  <g transform="translate(698 64)">
+    <path fill="#0d1612" d="M-12 79h115l16 11-16 12H-12l-16-12z"/>
+    <path fill="#476a50" d="M-12 76h115l16 11-16 9H-12l-16-9z"/>
+    <path fill="#72976a" d="M-12 76h115l11 8H-23z"/>
+    <path fill="#dca76e" d="M73 15h14v14H73z"/>
+    <path fill="#f4d391" d="M73 15h10v4H73z"/>
+    <path fill="#456c59" d="M-12 79 24 38l17 18L66 31l37 48z"/>
+    <path fill="#75a077" d="M-5 79 43 11l48 68z"/>
+    <path fill="#93ba8e" d="M-5 79 43 11l-9 68z"/>
+    <path fill="#dbe8be" d="M27 34 43 11l17 24-11-6-6 8-8-6z"/>
+    <path fill="none" stroke="#f4d391" stroke-width="3" stroke-linejoin="bevel" d="m55 79-11-9 13-9-13-8 2-9"/>
+  </g>
+
+  <g fill="#f5f1dd" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" text-anchor="middle" letter-spacing=".4">
+    <text x="113" y="219">BOOKS &amp; MANHWA</text>
+    <text x="325" y="219">DATA ENGINEERING</text>
+    <text x="539" y="219">VOLUNTEERING</text>
+    <text x="743" y="219">HIKING</text>
+  </g>
+  <g fill="#abc6b5" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle">
+    <text x="113" y="243">FILMS &amp; TV SERIES</text>
+    <text x="539" y="243">COMMUNITY SERVICE</text>
+    <text x="743" y="243">JOGGING &amp; NATURE TRIPS</text>
+  </g>
+</svg>

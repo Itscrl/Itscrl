@@ -1,14 +1,27 @@
 # Carl James Poopalaretnam
 
-I'm working toward a data engineering role. My college and personal projects cover Python, machine learning and web development. I like learning across those areas, with a growing focus on SQL, data modeling and repeatable data pipelines.
+**Computer Science student · Aspiring data engineer**
 
-## Selected projects
+I’m Carl, from **Bicol, Philippines**. I got into data engineering through machine learning coursework and a few detours into web development. I’m learning how to bring data in from different sources, clean it up, and organize it in databases so it’s easier to query and use. Lately I’ve been working with **Python, SQL, Fabric, Power BI and data tools**. I’m currently working toward a data engineering certification and pursuing related certifications.
 
-- [SaluAni inventory pipeline](https://github.com/Itscrl/saluani-data-pipeline): synthetic stock events, DuckDB models, Parquet exports, replay handling and data quality checks.
-- [Machine learning coursework](https://github.com/Itscrl/ML_projects): regression and classification exercises with dataset setup, train-only preprocessing and evaluation notes.
-- [RescueTweet](https://github.com/Itscrl/rescuetweet): a college NLP team project, with portable training paths and a Flask preview API. Team credits and model limitations are in its README.
-- [SignBridge thesis](https://github.com/Itscrl/SignBridge_Thesis): undergraduate thesis source and development milestones.
+[Email me](mailto:carljamespoopalaretnam@gmail.com) · [Browse my repositories](https://github.com/Itscrl?tab=repositories)
 
-[Personal portfolio source](https://github.com/Itscrl/Itscrl.github.io) · [Djai web project](https://github.com/Itscrl/djai-portfolio)
+![Pixel-art roadmap with four stops. Books, manhwa, films, and TV series. Data engineering. Volunteering and community service. Hiking, jogging, and nature trips.](assets/profile-trail.svg)
 
-These repositories show work I'm learning from and improving. My next priorities are deeper SQL practice, reliable incremental processing and explaining the choices behind each project clearly.
+> I learn by building projects and checking what the results actually support.
+
+## A few things about me
+
+- **Curious.** I like taking things apart to see how they work.
+- **Patient with the details.** When something breaks, I like tracing it back to where it started.
+- **Community-minded.** I volunteer at local tech and community events.
+- **Always learning.** I enjoy joining tech competitions to challenge myself, learn from others, and work as a team.
+- **Involved in organizations.** I’m part of several organizations where I get to work with people who bring different perspectives.
+- **A practical builder.** I love using my skills to build side projects that make everyday tasks easier, whether I’m helping someone else with their work or improving my own workflow.
+
+<details>
+<summary>When I close my laptop</summary>
+
+I like jogging, hiking, and taking nature trips around Bicol. I also read books and manhwa, watch films and TV series, and spend time in the garden.
+
+</details>
